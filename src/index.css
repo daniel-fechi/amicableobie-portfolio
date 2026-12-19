@@ -236,7 +236,7 @@ em {
 /* Editorial collage */
 
 .hero-collage {
-  position: absolute;
+  /* position: absolute;
   inset: -15% -2%;
   height: 130%;
   display: grid;
@@ -246,7 +246,17 @@ em {
   z-index: 0;
   pointer-events: none;
   will-change: transform;
+  transform-origin: center center; */
+
+  position: absolute;
+  inset: -15% -2%;
+  height: 130%;
+  overflow: hidden;
+  z-index: 0;
+  pointer-events: none;
+  transform: scale(1.08);
   transform-origin: center center;
+  will-change: transform;
 }
 
 .hero-collage-column {
@@ -1802,13 +1812,45 @@ em {
   }
 }
 
+/* TABLET: use three visible columns inside each collage set */
 @media (max-width: 768px) {
+  .hero-collage {
+    inset: -10% -5% !important;
+    height: 120% !important;
+  }
+
   .hero-collage-track {
     animation-duration: 90s;
   }
 
   .hero-collage-set {
-    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .hero-collage-column:nth-child(4) {
+    display: none;
+  }
+}
+
+/* MOBILE: use two visible columns; no empty grid tracks */
+@media (max-width: 540px) {
+  .hero-collage {
+    inset: -8% -8% !important;
+    height: 116% !important;
+  }
+
+  .hero-collage-set {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 4px;
+  }
+
+  .hero-collage-column {
+    gap: 4px;
+  }
+
+  .hero-collage-column:nth-child(3),
+  .hero-collage-column:nth-child(4) {
+    display: none;
   }
 }
 
@@ -2065,3 +2107,4 @@ em {
 .center-action{
   padding-bottom: 50px;
 }
+

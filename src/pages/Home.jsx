@@ -47,17 +47,17 @@ export default function Home() {
       <section className="home-hero">
         <div
           className="hero-collage"
-          style={{
-            position: 'absolute',
-            inset: '-15% -2%',
-            height: '130%',
-            overflow: 'hidden',
-            transform: `translate3d(0, ${-parallaxOffset}px, 0) scale(1.08)`,
-            transformOrigin: 'center center',
-            willChange: 'transform',
-            pointerEvents: 'none',
-            zIndex: 0,
-          }}
+          // style={{
+          //   position: 'absolute',
+          //   inset: '-15% -2%',
+          //   height: '130%',
+          //   overflow: 'hidden',
+          //   transform: `translate3d(0, ${-parallaxOffset}px, 0) scale(1.08)`,
+          //   transformOrigin: 'center center',
+          //   willChange: 'transform',
+          //   pointerEvents: 'none',
+          //   zIndex: 0,
+          // }}
         >
           <div className="hero-collage-track">
             {[0, 1].map((copy) => (
@@ -149,7 +149,7 @@ export default function Home() {
 
           <p className="hero-copy">{site.intro}</p>
 
-          <Link to="/colour" className="text-link light-link">
+          <Link to="/color" className="text-link light-link">
             EXPLORE THE COLOR WORK <ArrowUpRight size={16} />
           </Link>
         </div>
@@ -172,7 +172,7 @@ export default function Home() {
       </section>
 
       <section id="disciplines" className="discipline-section color-only-section">
-        <Link to="/colour" className="discipline-card color-discipline">
+        <Link to="/color" className="discipline-card color-discipline">
           <img
             className="image-fill-backdrop"
             src="/images/hero-18.jpeg"
