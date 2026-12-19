@@ -19,7 +19,7 @@ const videoProjects = [
   },
   {
     title: 'Soft Focus',
-    category: 'PORTRAIT',
+    category: 'NATURAL',
     year: '2026',
     layout: 'square',
     before: '/videos/lifestyle-before.mp4',
@@ -195,24 +195,7 @@ export default function ColourStudio() {
       <section className="page-pad colour-work">
         <SectionHeading eyebrow="SELECTED GRADES" title={<>Colour <em>studies.</em></>} text="A selection of frames and visual treatments." />
         <ProjectGrid projects={colourProjects} />
-
-        <div className="mt-24">
-          <SectionHeading
-            eyebrow="MOVING IMAGES"
-            title={<>Beyond the <em>still.</em></>}
-            text="A selection of colour grading transformations in motion."
-          />
-
-          <div className="mt-10 grid grid-cols-1 gap-x-6 gap-y-16 md:grid-cols-2">
-            {videoProjects.map((project) => (
-              <VideoComparison
-                key={project.title}
-                project={project}
-              />
-            ))}
-          </div>        
-        </div>
-
+        
         <div className="center-action"><a href="mailto:hello@amicableobie.com" className="button button-outline">DISCUSS A COLOUR PROJECT <ArrowUpRight size={16} /></a></div>
       </section>
     </div>
