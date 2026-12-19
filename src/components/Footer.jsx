@@ -8,17 +8,43 @@ export default function Footer() {
       <div className="footer-top">
         <div>
           <p className="eyebrow">HAVE A STORY IN MIND?</p>
-          <h2 className="footer-heading">Let’s make<br /><em>something matter.</em></h2>
+
+          <h2 className="footer-heading">
+            Let’s make
+            <br />
+            <em>something matter.</em>
+          </h2>
         </div>
-        <Link to="/contact" className="round-link" aria-label="Contact"><ArrowUpRight /></Link>
+
+        <Link to="/contact" className="round-link" aria-label="Contact">
+          <ArrowUpRight />
+        </Link>
       </div>
+
       <div className="footer-bottom">
-        <Link to="/" className="footer-brand">AMICABLEOBIE®</Link>
+        <Link to="/" className="footer-brand">
+          AMICABLEOBIE®
+        </Link>
+
         <div className="footer-links">
-          <a href="https://instagram.com/" target="_blank" rel="noreferrer"><Instagram size={15} /> Instagram</a>
-          <a href={`mailto:${site.email}`}><Mail size={15} /> Email</a>
+          <a
+            href={site.instagram}
+            target="_blank"
+            rel="noreferrer"
+          >
+            <Instagram size={15} />
+            Instagram
+          </a>
+
+          <a href={`mailto:${site.email}`}>
+            <Mail size={15} />
+            Email
+          </a>
         </div>
-        <span>© {new Date().getFullYear()} AMICABLEOBIE. ALL RIGHTS RESERVED.</span>
+
+        <span>
+          © {new Date().getFullYear()} AMICABLEOBIE. ALL RIGHTS RESERVED.
+        </span>
       </div>
     </footer>
   )

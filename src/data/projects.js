@@ -3,37 +3,104 @@ const image = (number) => `/images/hero-${String(number).padStart(2, '0')}.jpeg`
 export const projects = [
   {
     slug: 'blue-hour',
-    title: 'Blue Hour',
+    title: 'Trip to Morroco',
     category: 'Cinematic',
-    type: 'colour',
+    type: 'color',
     year: '2026',
     description: 'A restrained cinematic grade using cool shadow detail and warm highlights to give the frame a quiet sense of depth.',
-    cover: image(13),
-    images: [image(13), image(14), image(15), image(16)],
-    role: 'Colour grading · Look development'
+    cover: image(1),
+    role: 'Tutaevproduction'
   },
   {
-    slug: 'soft-focus',
-    title: 'Soft Focus',
-    category: 'Natural colour',
-    type: 'colour',
-    year: '2025',
+    slug: 'Extra Fly',
+    title: 'Extra Fly',
+    category: 'Natural color',
+    type: 'color',
+    year: '2026',
     description: 'A naturalistic finish with gentle contrast, carefully balanced skin tones and a soft highlight roll-off.',
-    cover: image(17),
-    images: [image(17), image(18), image(19), image(20)],
-    role: 'Colour grading · Colour correction'
+    cover: image(10),
+    role: 'Tutaevproduction'
   },
   {
     slug: 'the-long-way',
-    title: 'The Long Way',
+    title: 'Khrystene Coleman',
     category: 'Cinematic',
-    type: 'colour',
-    year: '2025',
+    type: 'color',
+    year: '2026',
     description: 'A cinematic treatment built on atmosphere, controlled saturation and rich tonal separation.',
-    cover: image(21),
-    images: [image(21), image(22), image(23), image(24)],
-    role: 'Colour grading · Look development'
-  }
+    cover: image(20),
+    role: 'Yaw Ankara'
+  },
+  {
+    slug: 'Garth de Bruno Austin',
+    title: 'Garth de Bruno Austin',
+    category: 'Cinematic',
+    type: 'color',
+    mediaType: 'video',
+    year: '2026',
+    description: 'A cinematic treatment built on atmosphere, controlled saturation and rich tonal separation.',
+    cover: '/images/dv2.mp4',
+    role: 'Garth de Bruno Austin'
+  },
+  {
+    slug: 'Garth de Bruno Austinn',
+    title: 'Garth de Bruno Austin',
+    category: 'Cinematic',
+    type: 'color',
+    mediaType: image,
+    year: '2026',
+    description: 'A cinematic treatment built on atmosphere, controlled saturation and rich tonal separation.',
+    cover: image(31),
+    role: 'Garth de Bruno Austin'
+  },
+  {
+    slug: 'John Brawley',
+    title: 'John Brawley',
+    category: 'Cinematic',
+    type: 'color',
+    mediaType: 'video',
+    year: '2026',
+    description: 'A cinematic treatment built on atmosphere, controlled saturation and rich tonal separation.',
+    cover: '/images/dv3.mp4',
+    role: 'John Brawley'
+  },
+    {
+    slug: 'Ben Saffer',
+    title: 'Ben Saffer',
+    category: 'Cinematic',
+    type: 'color',
+    mediaType: image,
+    year: '2026',
+    description: 'A cinematic treatment built on atmosphere, controlled saturation and rich tonal separation.',
+    cover: image(35),
+    role: 'Ben Saffer'
+  },
+    {
+    slug: 'Ben Safferr',
+    title: 'Ben Saffer',
+    category: 'Cinematic',
+    type: 'color',
+    mediaType: 'video',
+    year: '2026',
+    description: 'A cinematic treatment built on atmosphere, controlled saturation and rich tonal separation.',
+    cover: '/images/dv4.mp4',
+    role: 'Ben Saffer'
+  },
+  {
+    slug: 'Christopher Schlierf',
+    title: 'Christopher Schlierf',
+    category: 'Cinematic',
+    type: 'color',
+    mediaType: image,
+    year: '2026',
+    description: 'A cinematic treatment built on atmosphere, controlled saturation and rich tonal separation.',
+    cover: image(32),
+    role: 'Christopher Schlierf'
+  },
+
+
+
+
 ]
 
-export const colourProjects = projects
+export const colorProjects = projects

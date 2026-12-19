@@ -4,7 +4,7 @@ import { useState } from 'react'
 import { useTheme } from '../context/ThemeContext'
 
 const links = [
-  ['Colour studio', '/colour'],
+  ['Color studio', '/color'],
   ['About', '/about'],
   ['Contact', '/contact'],
 ]

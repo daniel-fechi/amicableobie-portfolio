@@ -6,7 +6,7 @@ export default function About() {
   return (
     <div className="page page-pad about-page">
       <section className="about-layout">
-        <div className="about-image"><img src="/images/hero-18.jpeg" alt="A cinematic colour grading study" /><span className="image-caption">AMICABLEOBIE / COLOUR IN PRACTICE</span></div>
+        <div className="about-image"><img src="/images/obie.jpeg" alt="A cinematic colour grading study" /><span className="image-caption">AMICABLEOBIE / COLOR IN PRACTICE</span></div>
         <div className="about-copy">
           <p className="eyebrow">A LITTLE ABOUT ME</p>
           <h1>Curious by nature.<br /><em>Intentional by design.</em></h1>
