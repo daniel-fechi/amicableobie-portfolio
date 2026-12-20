@@ -173,16 +173,16 @@ export default function Home() {
 
       <section id="disciplines" className="discipline-section color-only-section">
         <Link to="/color" className="discipline-card color-discipline">
-          <img
+          <video
             className="image-fill-backdrop"
-            src="/gif/dv100.gif"
+            src="/images/dv100.mp4"
             alt=""
             aria-hidden="true"
           />
 
-          <img
+          <video
             className="image-fill-foreground"
-            src="/gif/dv100.gif"
+            src="/images/dv100.mp4"
             alt="Cinematic color grading study"
           />
 
