@@ -186,9 +186,9 @@ export default function ColourStudio() {
       <section className="page-hero colour-hero">
 
         {/* Blurred background video */}
-        <video
+        <img
           className="hero-video-backdrop"
-          src="/images/dv100.mp4"
+          src="/gif/dv100.gif"
           autoPlay
           muted
           loop
@@ -197,9 +197,9 @@ export default function ColourStudio() {
         />
 
         {/* Main video - full frame visible */}
-        <video
+        <img
           className="hero-video-foreground"
-          src="/images/dv100.mp4"
+          src="/gif/dv100.gif"
           autoPlay
           muted
           loop

@@ -175,14 +175,14 @@ export default function Home() {
         <Link to="/color" className="discipline-card color-discipline">
           <img
             className="image-fill-backdrop"
-            src="/images/hero-18.jpeg"
+            src="/gif/dv100.gif"
             alt=""
             aria-hidden="true"
           />
 
           <img
             className="image-fill-foreground"
-            src="/images/hero-18.jpeg"
+            src="/gif/dv100.gif"
             alt="Cinematic color grading study"
           />
 
